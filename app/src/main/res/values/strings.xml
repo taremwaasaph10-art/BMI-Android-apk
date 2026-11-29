@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">BMI Calculator</string>
+
+    <string name="title">BMI Calculator</string>
+    <string name="subtitle">Enter your weight and height to calculate your body mass index.</string>
+
+    <string name="weight_label">Weight</string>
+    <string name="weight_unit">kg</string>
+    <string name="height_label">Height</string>
+    <string name="height_unit">m</string>
+    <string name="height_helper">In metres, for example 1.75</string>
+    <string name="calculate">Calculate</string>
+
+    <string name="result_label">Your BMI</string>
+    <string name="category_underweight">Underweight</string>
+    <string name="category_normal">Normal weight</string>
+    <string name="category_overweight">Overweight</string>
+    <string name="category_obese">Obesity</string>
+    <string name="range_underweight">BMI below 18.5</string>
+    <string name="range_normal">BMI from 18.5 to 24.9</string>
+    <string name="range_overweight">BMI from 25 to 29.9</string>
+    <string name="range_obese">BMI of 30 or more</string>
+
+    <string name="error_weight_empty">Enter your weight</string>
+    <string name="error_height_empty">Enter your height</string>
+    <string name="error_not_a_number">Enter a valid number</string>
+    <string name="error_not_positive">Enter a value greater than zero</string>
+    <string name="error_weight_too_large">Enter a weight of 500 kg or less</string>
+    <string name="error_height_too_large">Enter the height in metres, for example 1.75</string>
+
+    <string name="disclaimer">This result is for information only and does not replace the advice of a healthcare professional.</string>
+</resources>

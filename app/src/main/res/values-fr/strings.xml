@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Calcul IMC</string>
+
+    <string name="title">Calcul IMC</string>
+    <string name="subtitle">Saisissez votre poids et votre taille pour calculer votre indice de masse corporelle.</string>
+
+    <string name="weight_label">Poids</string>
+    <string name="weight_unit">kg</string>
+    <string name="height_label">Taille</string>
+    <string name="height_unit">m</string>
+    <string name="height_helper">En mètres, par exemple 1,75</string>
+    <string name="calculate">Calculer</string>
+
+    <string name="result_label">Votre IMC</string>
+    <string name="category_underweight">Insuffisance pondérale</string>
+    <string name="category_normal">Corpulence normale</string>
+    <string name="category_overweight">Surpoids</string>
+    <string name="category_obese">Obésité</string>
+    <string name="range_underweight">IMC inférieur à 18,5</string>
+    <string name="range_normal">IMC de 18,5 à 24,9</string>
+    <string name="range_overweight">IMC de 25 à 29,9</string>
+    <string name="range_obese">IMC de 30 ou plus</string>
+
+    <string name="error_weight_empty">Saisissez votre poids</string>
+    <string name="error_height_empty">Saisissez votre taille</string>
+    <string name="error_not_a_number">Saisissez un nombre valide</string>
+    <string name="error_not_positive">Saisissez une valeur supérieure à zéro</string>
+    <string name="error_weight_too_large">Saisissez un poids de 500 kg ou moins</string>
+    <string name="error_height_too_large">Saisissez la taille en mètres, par exemple 1,75</string>
+
+    <string name="disclaimer">Ce résultat est fourni à titre indicatif et ne remplace pas l\'avis d\'un professionnel de santé.</string>
+</resources>
